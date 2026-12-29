@@ -46,8 +46,6 @@ pdb, itp = martinize_rna("input.pdb", output_structure="cg.pdb", output_topology
 > *Biophys J*. 2025 Aug 5:S0006-3495(25)00483-7.
 > doi: [10.1016/j.bpj.2025.07.034](https://doi.org/10.1016/j.bpj.2025.07.034)
 
-[![DOI](https://zenodo.org/badge/944535799.svg)](https://doi.org/10.5281/zenodo.19207978)
-
 ## Other Martini 3 related work
 
 Automated Ligand Parametrization:
